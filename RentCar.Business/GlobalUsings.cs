@@ -1,0 +1,12 @@
+global using Dapper;
+global using RentCar.Models.Common;
+global using RentCar.Models.Entities;
+global using RentCar.Models.Enums;
+global using RentCar.Models.Exceptions;
+global using RentCar.Models.Requests;
+global using RentCar.Models.ViewModels;
+global using RentCar.Business.Configuration;
+global using RentCar.Business.Data;
+global using RentCar.Business.Helpers;
+global using RentCar.Business.Interfaces;
+global using RentCar.Business.Security;

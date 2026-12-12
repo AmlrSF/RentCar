@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RentCar.Business/RentCar.Business.csproj" />
+  <Project Path="RentCar.Models/RentCar.Models.csproj" />
+  <Project Path="RentCar.WinForms/RentCar.WinForms.csproj" />
+</Solution>

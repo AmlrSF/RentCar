@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.100" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RentCar.Models\RentCar.Models.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the database schema is shipped inside the DLL and executed on first run -->
+    <EmbeddedResource Include="Data\Scripts\schema.sql" />
+  </ItemGroup>
+
+</Project>
